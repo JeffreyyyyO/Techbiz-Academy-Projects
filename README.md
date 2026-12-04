@@ -33,7 +33,7 @@ This section contains the completed Cybersecurity & Networking projects from bot
 | **Week 3<br>Task 8** | Nov 26th | [**Cyber Kill Chain & MITRE ATT&CK Introduction**](<./docs/SOC Week 3, Task 8 — Cyber Kill Chain & MITRE ATT&CK Introduction.pdf>) | [**OSPFv2 Single-Area**](<./docs/SOC Week 3, Task 9 — OSPFv2 Single-Area.pdf>) |
 | **Week 3<br>Task 9** | Nov 28th | [**Network Traffic Analysis — Wireshark Basics**](<./docs/SOC Week 3, Task 9 — Network Traffic Analysis — Wireshark Basics.pdf>) | [**Inter-VLAN Routing and First-Hop Redundancy**](<./docs/CCNA Week 3, Task 9 — Inter-VLAN Routing and First-Hop Redundancy.pdf>) |
 | **Week 4<br>Task 10** | Dec 1st | [**What is SIEM? + Installing Splunk**](<./docs/SOC Week 4, Task 10 — What is SIEM? + Installing Splunk.pdf>) | [**DHCP, NAT and PAT**](<./docs/SOC Week 4, Task 10 — DHCP, NAT and PAT.pdf>) |
-| **Week 4<br>Task 11** | Dec 3th | Ingest Logs into SIEM + Basic Searches | IPv6 Addressing and Dual-Stack Routing |
+| **Week 4<br>Task 11** | Dec 3rd | [**Ingesting Logs into SIEM & Basic Searches**](<./docs/SOC Week 4, Task 11 — Ingesting Logs into SIEM & Basic Searches.pdf>) | [**IPv6 Addressing & Dual-Stack Routing**](<./docs/CCNA Week 4, Task 11 — IPv6 Addressing & Dual-Stack Routing.pdf>) |
 | **Week 4<br>Task 12** | Dec 5th | SIEM Dashboards & Alerts | Access Control Lists |
 | **Week 5<br>Task 13** | Dec 8th | Phishing Email Analysis | Device Hardening and Layer 2 Security |
 | **Week 5<br>Task 14** | Dec 10th | Threat Intelligence & IOCs | Wireless Networking |
