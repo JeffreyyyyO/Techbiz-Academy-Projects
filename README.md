@@ -36,7 +36,7 @@ This section contains the completed Cybersecurity & Networking projects from bot
 | **Week 4<br>Task 11** | Dec 3rd | [**Ingesting Logs into SIEM & Basic Searches**](<./docs/SOC Week 4, Task 11 — Ingesting Logs into SIEM & Basic Searches.pdf>) | [**IPv6 Addressing & Dual-Stack Routing**](<./docs/CCNA Week 4, Task 11 — IPv6 Addressing & Dual-Stack Routing.pdf>) |
 | **Week 4<br>Task 12** | Dec 5th | [**SIEM Dashboards & Alerts**](<./docs/SOC Week 4, Task 12 — SIEM Dashboards & Alerts.pdf>) | [**Access Control Lists**](<./docs/CCNA Week 4, Task 12 — Access Control Lists.pdf>) |
 | **Week 5<br>Task 13** | Dec 8th | [**Phishing Email Analysis**](<./docs/SOC Week 5, Task 13 — Phishing Email Analysis.pdf>) | [**Device Hardening and Layer 2 Security**](<./docs/CCNA Week 5, Task 13 — Device Hardening and Layer 2 Security.pdf>) |
-| **Week 5<br>Task 14** | Dec 10th | Threat Intelligence & IOCs | Wireless Networking |
+| **Week 5<br>Task 14** | Dec 10th | [**Threat Intelligence & IOCs**](<./docs/SOC Week 5, Task 14 — Threat Intelligence & IOCs.pdf>) | Wireless Networking |
 | **Week 5<br>Task 15** | Dec 12th | Incident Detection — Investigate an Attack in Logs | Automation and Programmability |
 | **Week 6<br>Task 16** | Dec 15th | Incident Response Process (NIST Phases) | Timed Troubleshooting — Fix a Network You Did Not Build |
 | **Week 6<br>Task 17** | Dec 17th | Hands-on Investigation (LetsDefend / CyberDefenders) | CCNA 200-301 Exam Preparation |
