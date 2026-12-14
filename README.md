@@ -3,7 +3,7 @@
   <h1>Techbiz Academy Projects</h1>
   <p>Executed by</p>
   <h3><img width="15" height="15" alt="shield(2)" src="https://github.com/user-attachments/assets/de672627-9503-420d-9e2c-8ebf0353afa8" /> Jeffrey Obi</h3>
-  <p><a href="https://jeffreyyyyo.github.io/Techbiz-Academy-Projects/"><strong>TechBiz Academy Project Portfolio<strong> <img width="15" height="15" alt="ext-link" src="https://github.com/user-attachments/assets/864ec03f-2ad0-462d-bf5f-1ceb63564760" /></a> • <a href="https://jeffreyyyyo.github.io/Portfolio/"><strong>Personal Portfolio<strong> <img width="15" height="15" alt="ext-link" src="https://github.com/user-attachments/assets/864ec03f-2ad0-462d-bf5f-1ceb63564760" /></a></p>
+  <p><a href="https://jeffreyyyyo.github.io/Techbiz-Academy-Projects/" target="_blank"><strong>TechBiz Academy Project Portfolio<strong> <img width="15" height="15" alt="ext-link" src="https://github.com/user-attachments/assets/864ec03f-2ad0-462d-bf5f-1ceb63564760"/></a> • <a href="https://jeffreyyyyo.github.io/Portfolio/ target="_blank""><strong>Personal Portfolio<strong> <img width="15" height="15" alt="ext-link" src="https://github.com/user-attachments/assets/864ec03f-2ad0-462d-bf5f-1ceb63564760"/></a></p>
 </div>
 
 ## Disclaimer
