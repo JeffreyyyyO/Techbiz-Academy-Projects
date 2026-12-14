@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Techbiz Academy Projects</title>
+  <meta name="description" content="SOC Analyst and CCNA Networking internship project reports by Jeffrey Obi." />
+  <meta name="theme-color" content="#07111f" />
+
+  <link rel="icon" href="./images/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml" />
+
+  <meta property="og:title" content="Projects — Techbiz Academy Projects" />
+  <meta property="og:description" content="30 submitted SOC Analyst and CCNA Networking project reports." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./images/og-thumbnail.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Projects — Techbiz Academy Projects" />
+  <meta name="twitter:description" content="30 submitted SOC Analyst and CCNA Networking project reports." />
+  <meta name="twitter:image" content="./images/og-thumbnail.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#07111f",
+            panel: "#0b1a2e",
+            line: "#1e3350",
+            mint: "#21f3a6",
+            cyan: "#18c8ff"
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+
+<body class="bg-ink text-slate-200 antialiased font-sans">
+
+  <a href="#main"
+     class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-mint focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink">
+    Skip to content
+  </a>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-ink/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="./index.html" class="flex shrink-0 items-center gap-2">
+        <img src="./images/favicon.svg" alt="" class="h-8 w-8" />
+        <span class="hidden text-sm font-bold tracking-tight text-white sm:inline">
+          Techbiz <span class="text-mint">Academy</span> Projects
+        </span>
+      </a>
+
+      <nav class="ml-auto flex items-center gap-1 overflow-x-auto text-sm text-slate-300">
+        <a href="./index.html" class="rounded-lg px-2.5 py-2 hover:bg-white/5 hover:text-white">Home</a>
+        <a href="./projects.html" class="rounded-lg px-2.5 py-2 hover:bg-white/5 hover:text-white">Projects</a>
+        <a href="./achievements.html" class="rounded-lg px-2.5 py-2 hover:bg-white/5 hover:text-white">Achievements</a>
+        <a href="./privacy.html" class="rounded-lg px-2.5 py-2 hover:bg-white/5 hover:text-white">Privacy</a>
+        <a href="./licensing.html" class="rounded-lg px-2.5 py-2 hover:bg-white/5 hover:text-white">Licensing</a>
+        <a href="https://jeffreyyyyo.github.io/Portfolio/" target="_blank" rel="noopener"
+           class="rounded-lg border border-mint/30 bg-mint/10 px-2.5 py-2 text-mint hover:bg-mint/20">
+          Main Portfolio ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="projects" class="scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-7xl">
+
+        <div class="mb-8 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-mint">Project library</p>
+            <h1 class="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+              30 submitted reports. 6 upcoming.
+            </h1>
+            <p class="mt-2 max-w-2xl text-sm text-slate-400">
+              Open a report in the built-in PDF reader or jump straight to the PDF.
+              Week 6 tasks unlock one at a time on the cohort schedule.
+            </p>
+          </div>
+
+          <div class="flex w-full flex-col gap-3 sm:flex-row lg:w-auto">
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter projects">
+              <button class="filter-btn active rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300" data-filter="all" aria-selected="true">
+                All <span class="ml-1 text-slate-500" id="count-all">36</span>
+              </button>
+              <button class="filter-btn rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300" data-filter="soc" aria-selected="false">
+                SOC <span class="ml-1 text-slate-500" id="count-soc">18</span>
+              </button>
+              <button class="filter-btn rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300" data-filter="ccna" aria-selected="false">
+                CCNA <span class="ml-1 text-slate-500" id="count-ccna">18</span>
+              </button>
+              <button class="filter-btn rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300" data-filter="completed" aria-selected="false">
+                Submitted <span class="ml-1 text-slate-500" id="count-completed">30</span>
+              </button>
+              <button class="filter-btn rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300" data-filter="upcoming" aria-selected="false">
+                Upcoming <span class="ml-1 text-slate-500" id="count-upcoming">6</span>
+              </button>
+            </div>
+
+            <label class="relative block">
+              <span class="sr-only">Search projects</span>
+              <input id="searchInput"
+                     type="search"
+                     placeholder="Search title, week, task, tag…"
+                     class="w-full rounded-xl border border-white/10 bg-panel px-4 py-2.5 text-sm text-white placeholder-slate-500 outline-none ring-0 focus:border-mint/50 sm:w-64" />
+            </label>
+          </div>
+        </div>
+
+        <div id="soc" class="scroll-mt-28"></div>
+        <div id="ccna" class="scroll-mt-28"></div>
+
+        <div id="projectGrid" class="grid gap-4 md:grid-cols-2 xl:grid-cols-3"></div>
+
+        <noscript>
+          <div class="mt-6 rounded-xl border border-amber-400/20 bg-amber-400/10 p-4 text-sm text-amber-200">
+            JavaScript is disabled. Please open the PDFs directly from the <code>docs/</code> folder.
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-ink px-4 py-10 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-7xl">
+      <div class="flex flex-wrap items-center justify-between gap-4 text-xs text-slate-400">
+        <a href="./index.html" class="rounded-lg border border-white/10 px-3 py-2 hover:bg-white/10">← Home</a>
+        <a href="#projects" class="text-slate-500 hover:text-white">Back to top ↑</a>
+        <a href="./achievements.html" class="rounded-lg border border-white/10 px-3 py-2 hover:bg-white/10">Achievements →</a>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-500">
+        <a href="./projects.html" class="hover:text-white">Projects</a>
+        <a href="./achievements.html" class="hover:text-white">Achievements</a>
+        <a href="./privacy.html" class="hover:text-white">Privacy</a>
+        <a href="./licensing.html" class="hover:text-white">Licensing</a>
+        <a href="./LICENSE" class="hover:text-white">LICENSE</a>
+        <a href="./CONTENT-LICENSE.md" class="hover:text-white">Content License</a>
+      </div>
+
+      <div class="mt-6 border-t border-white/5 pt-6 text-xs text-slate-600">
+        © 2026 Jeffrey Obi. Project content all rights reserved. Site code MIT.
+      </div>
+    </div>
+  </footer>
+
+  <!-- PDF Reader Modal -->
+  <div id="pdfModal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+    <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" data-close-modal></div>
+
+    <div class="relative mx-auto flex h-full max-h-[95vh] w-[96vw] max-w-6xl flex-col overflow-hidden rounded-2xl border border-white/15 bg-panel shadow-2xl sm:my-[2.5vh]">
+      <div class="flex items-start justify-between gap-4 border-b border-white/10 p-4 sm:p-5">
+        <div class="min-w-0">
+          <div id="pdfModalMeta" class="text-xs font-semibold uppercase tracking-wider text-mint"></div>
+          <h2 id="pdfModalTitle" class="mt-1 truncate text-base font-bold text-white sm:text-lg"></h2>
+        </div>
+
+        <div class="flex shrink-0 items-center gap-2">
+          <a id="pdfOpenNew" href="#" target="_blank" rel="noopener"
+             class="hidden rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10 sm:inline-block">
+            Open in new tab
+          </a>
+          <a id="pdfDownload" href="#" download
+             class="hidden rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10 sm:inline-block">
+            Download
+          </a>
+          <button id="pdfCloseBtn" type="button"
+                  class="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10"
+                  aria-label="Close PDF reader">
+            Close ✕
+          </button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 border-b border-white/10 bg-white/[0.02] px-3 py-2 text-xs text-slate-400">
+        <button id="pdfPrevPage" type="button" class="rounded-lg border border-white/10 px-2.5 py-1.5 hover:bg-white/10 disabled:opacity-30" disabled>
+          ← Prev
+        </button>
+
+        <div class="flex items-center gap-1">
+          <input id="pdfPageInput" type="number" min="1" value="1"
+                 class="w-14 rounded-lg border border-white/10 bg-ink px-2 py-1.5 text-center text-xs text-white outline-none focus:border-mint/50" />
+          <span>/ <span id="pdfPageCount">–</span></span>
+        </div>
+
+        <button id="pdfNextPage" type="button" class="rounded-lg border border-white/10 px-2.5 py-1.5 hover:bg-white/10 disabled:opacity-30" disabled>
+          Next →
+        </button>
+
+        <span class="mx-1 hidden h-4 w-px bg-white/10 sm:block"></span>
+
+        <button id="pdfZoomOut" type="button" class="rounded-lg border border-white/10 px-2.5 py-1.5 hover:bg-white/10">−</button>
+        <span id="pdfZoomLabel" class="w-10 text-center">100%</span>
+        <button id="pdfZoomIn" type="button" class="rounded-lg border border-white/10 px-2.5 py-1.5 hover:bg-white/10">+</button>
+
+        <span class="ml-auto hidden text-[11px] text-slate-600 sm:inline">
+          Use ← → to change pages, Esc to close
+        </span>
+      </div>
+
+      <div id="pdfBody" class="relative flex-1 overflow-auto bg-slate-950/60 p-3 sm:p-5">
+        <div id="pdfStatus" class="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-sm text-slate-300">
+          Loading PDF…
+        </div>
+
+        <div id="pdfCanvasWrap" class="hidden flex min-h-full items-start justify-center">
+          <canvas id="pdfCanvas" class="pdf-canvas" aria-label="PDF report page"></canvas>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 p-3 sm:px-5">
+        <button id="pdfPrevProject" type="button"
+                class="rounded-lg border border-white/10 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10 disabled:opacity-30">
+          ← Previous project
+        </button>
+
+        <a href="#projects" id="pdfBackToProjects"
+           class="text-xs font-semibold text-mint hover:text-emerald-300">
+          Back to all projects
+        </a>
+
+        <button id="pdfNextProject" type="button"
+                class="rounded-lg border border-white/10 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-white/10 disabled:opacity-30">
+          Next project →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PDF.js loader: local first, CDN fallback -->
+  <script>
+    (function () {
+      const localScript = './vendor/pdfjs/pdf.min.js';
+      const cdnScript = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+      const localWorker = './vendor/pdfjs/pdf.worker.min.js';
+      const cdnWorker = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+      function loadScript(src) {
+        return new Promise((resolve, reject) => {
+          const s = document.createElement('script');
+          s.src = src;
+          s.onload = () => resolve(src);
+          s.onerror = () => reject(new Error('Failed to load ' + src));
+          document.head.appendChild(s);
+        });
+      }
+
+      async function fileExists(url) {
+        try {
+          const res = await fetch(url, { method: 'HEAD' });
+          return res.ok;
+        } catch (_) {
+          return false;
+        }
+      }
+
+      window.__pdfJsReady = (async function () {
+        let used = null;
+        try {
+          used = await loadScript(localScript);
+        } catch (_) {
+          used = await loadScript(cdnScript);
+        }
+
+        if (window.pdfjsLib) {
+          const localWorkerOk = await fileExists(localWorker);
+          window.pdfjsLib.GlobalWorkerOptions.workerSrc =
+            localWorkerOk ? localWorker : cdnWorker;
+        }
+
+        return used;
+      })();
+    })();
+  </script>
+
+  <!-- Project data + reader -->
+  <script>
+    const PROJECTS = [
+      // SOC Analyst Internship
+      { id: "soc-w1t1", track: "SOC Analyst", week: 1, task: 1,
+        title: "Cyber Security Intro + What is a SOC?",
+        summary: "Covers the CIA triad, threat vs vulnerability vs risk, SOC purpose and 24/7 monitoring, L1/L2/L3 analyst responsibilities, and blue vs red team roles.",
+        tags: ["CIA Triad", "SOC", "Blue Team", "Red Team", "TryHackMe"],
+        date: "2026-11-10", status: "completed", score: "10/10",
+        files: ["docs/soc-w1t1-cybersecurity-intro.pdf"] },
+      { id: "soc-w1t2", track: "SOC Analyst", week: 1, task: 2,
+        title: "Networking Basics for Defenders",
+        summary: "Maps OSI layers and common protocols, builds a 10-port table, explains DNS resolution flow, and contrasts normal vs suspicious traffic.",
+        tags: ["OSI Model", "TCP/IP", "DNS", "Ports", "Defender"],
+        date: "2026-11-12", status: "completed", score: "10/10",
+        files: ["docs/soc-w1t2-networking-basics-for-defenders.pdf"] },
+      { id: "soc-w1t3", track: "SOC Analyst", week: 1, task: 3,
+        title: "Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM",
+        summary: "Documents VirtualBox installation, Kali/Ubuntu and Windows VMs, internal network configuration, and connectivity tests.",
+        tags: ["VirtualBox", "Kali Linux", "Windows VM", "Lab Setup"],
+        date: "2026-11-14", status: "completed", score: "10/10",
+        files: ["docs/soc-w1t3-lab-setup-virtualbox-kali-windows-vm.pdf"] },
+      { id: "soc-w2t4", track: "SOC Analyst", week: 2, task: 4,
+        title: "Linux Basics & Log Files",
+        summary: "Covers Linux navigation and file viewing, /var/log locations, auth.log/syslog, grep for failed logins, and tail -f live monitoring.",
+        tags: ["Linux", "/var/log", "grep", "auth.log", "Logs"],
+        date: "2026-11-17", status: "completed", score: "10/10",
+        files: ["docs/soc-w2t4-linux-basics-log-files.pdf"] },
+      { id: "soc-w2t5", track: "SOC Analyst", week: 2, task: 5,
+        title: "Windows Logs & Event Viewer (Event IDs)",
+        summary: "Explains Event Viewer, Security/System/Application logs, key Event IDs such as 4624, 4625, 4688, 4720, and analysis of a failed-logon event.",
+        tags: ["Windows", "Event Viewer", "Event ID 4624", "Event ID 4625", "Logs"],
+        date: "2026-11-19", status: "completed", score: "10/10",
+        files: ["docs/soc-w2t5-windows-logs-event-viewer-event-ids.pdf"] },
+      { id: "soc-w2t6", track: "SOC Analyst", week: 2, task: 6,
+        title: "Understanding Logs & Log Analysis Basics",
+        summary: "Defines five log types, breaks down an Apache log line, compares normal vs suspicious entries, and introduces baselining.",
+        tags: ["Log Analysis", "Apache", "Baseline", "SIEM Prep"],
+        date: "2026-11-21", status: "completed", score: "10/10",
+        files: ["docs/soc-w2t6-understanding-logs-log-analysis-basics.pdf"] },
+      { id: "soc-w3t7", track: "SOC Analyst", week: 3, task: 7,
+        title: "Malware Types & Common Attacks",
+        summary: "Covers virus, worm, trojan, ransomware, spyware, rootkit, plus phishing, DoS/DDoS, MITM, brute force, and detection signs.",
+        tags: ["Malware", "Phishing", "DoS", "Brute Force", "Detection"],
+        date: "2026-11-24", status: "completed", score: "10/10",
+        files: ["docs/soc-w3t7-malware-types-common-attacks.pdf"] },
+      { id: "soc-w3t8", track: "SOC Analyst", week: 3, task: 8,
+        title: "Cyber Kill Chain & MITRE ATT&CK Introduction",
+        summary: "Explains the seven Cyber Kill Chain stages, MITRE ATT&CK tactics/techniques, and maps an attack to the kill chain.",
+        tags: ["Cyber Kill Chain", "MITRE ATT&CK", "T1110", "Threat Mapping"],
+        date: "2026-11-26", status: "completed", score: "10/10",
+        files: ["docs/soc-w3t8-cyber-kill-chain-mitre-attack.pdf"] },
+      { id: "soc-w3t9", track: "SOC Analyst", week: 3, task: 9,
+        title: "Network Traffic Analysis — Wireshark Basics",
+        summary: "Covers packet capture, display filters such as http, dns, ip.addr, HTTP request inspection, and suspicious plaintext traffic.",
+        tags: ["Wireshark", "Packet Capture", "Display Filters", "HTTP", "DNS"],
+        date: "2026-11-28", status: "completed", score: "10/10",
+        files: ["docs/soc-w3t9-network-traffic-analysis-wireshark-basics.pdf"] },
+      { id: "soc-w4t10", track: "SOC Analyst", week: 4, task: 10,
+        title: "What is SIEM? + Installing Splunk",
+        summary: "Explains SIEM concepts, benefits, log collection, correlation, alerting, dashboards, and Splunk Free installation.",
+        tags: ["SIEM", "Splunk", "Log Collection", "Dashboard"],
+        date: "2026-12-01", status: "completed", score: "10/10",
+        files: ["docs/soc-w4t10-siem-installing-splunk.pdf"] },
+      { id: "soc-w4t11", track: "SOC Analyst", week: 4, task: 11,
+        title: "Ingesting Logs into SIEM & Basic Searches",
+        summary: "Documents sending sample/VM logs into Splunk, SPL searches, failed-login filtering, counts, and time-range filters.",
+        tags: ["Splunk", "SPL", "Log Ingestion", "Search"],
+        date: "2026-12-03", status: "completed", score: "10/10",
+        files: ["docs/soc-w4t11-ingesting-logs-siem-basic-searches.pdf"] },
+      { id: "soc-w4t12", track: "SOC Analyst", week: 4, task: 12,
+        title: "SIEM Dashboards & Alerts",
+        summary: "Covers converting searches into visualizations, adding dashboard panels, creating alert rules, and testing alert triggers.",
+        tags: ["Splunk", "Dashboard", "Alerts", "Visualization"],
+        date: "2026-12-05", status: "completed", score: "10/10",
+        files: ["docs/soc-w4t12-siem-dashboards-alerts.pdf"] },
+      { id: "soc-w5t13", track: "SOC Analyst", week: 5, task: 13,
+        title: "Phishing Email Analysis",
+        summary: "Analyzes email headers, sender spoofing, SPF/DKIM, suspicious URLs via VirusTotal, red flags, and a phishing verdict.",
+        tags: ["Phishing", "Email Headers", "SPF", "DKIM", "VirusTotal"],
+        date: "2026-12-08", status: "completed", score: "10/10",
+        files: ["docs/soc-w5t13-phishing-email-analysis.pdf"] },
+      { id: "soc-w5t14", track: "SOC Analyst", week: 5, task: 14,
+        title: "Threat Intelligence & IOCs",
+        summary: "Covers IOC types (IP, domain, URL, hash), AbuseIPDB reputation, VirusTotal hash lookup, and malicious/benign verdicts.",
+        tags: ["Threat Intel", "IOC", "VirusTotal", "AbuseIPDB"],
+        date: "2026-12-10", status: "completed", score: "10/10",
+        files: ["docs/soc-w5t14-threat-intelligence-iocs.pdf"] },
+      { id: "soc-w5t15", track: "SOC Analyst", week: 5, task: 15,
+        title: "Incident Detection — Investigate an Attack in Logs",
+        summary: "Finds failed-login spikes, identifies source IP and attempt count, checks for successful 4624 logons, and builds an attack timeline.",
+        tags: ["Incident Detection", "Brute Force", "4625", "Timeline", "SIEM"],
+        date: "2026-12-12", status: "completed", score: "10/10",
+        files: ["docs/soc-w5t15-incident-detection-investigate-attack-logs.pdf"] },
+      { id: "soc-w6t16", track: "SOC Analyst", week: 6, task: 16,
+        title: "Incident Response Process (NIST Phases)",
+        summary: "Upcoming Week 6 task: incident response process using NIST phases.",
+        tags: ["Incident Response", "NIST", "Upcoming"],
+        date: "2026-12-15", status: "upcoming", score: null, files: [] },
+      { id: "soc-w6t17", track: "SOC Analyst", week: 6, task: 17,
+        title: "Hands-on Investigation (LetsDefend / CyberDefenders)",
+        summary: "Upcoming Week 6 task: hands-on investigation using LetsDefend/CyberDefenders.",
+        tags: ["LetsDefend", "CyberDefenders", "Investigation", "Upcoming"],
+        date: "2026-12-17", status: "upcoming", score: null, files: [] },
+      { id: "soc-w6t18", track: "SOC Analyst", week: 6, task: 18,
+        title: "CAPSTONE — Full Incident Investigation + Report",
+        summary: "Upcoming Week 6 capstone: full incident investigation and report.",
+        tags: ["Capstone", "Incident Investigation", "Report", "Upcoming"],
+        date: "2026-12-19", status: "upcoming", score: null, files: [] },
+
+      // CCNA Networking Internship
+      { id: "ccna-w1t1", track: "CCNA Networking", week: 1, task: 1,
+        title: "Build Your CCNA Lab + How Networks Actually Work",
+        summary: "Builds a Packet Tracer topology with 2 routers, 2 switches, 4 PCs, addressing, ping path, and device roles.",
+        tags: ["Packet Tracer", "Topology", "Ping Path", "CCNA Lab"],
+        date: "2026-11-10", status: "completed", score: "10/10",
+        files: ["docs/ccna-w1t1-build-ccna-lab-how-networks-work.pdf"] },
+      { id: "ccna-w1t2", track: "CCNA Networking", week: 1, task: 2,
+        title: "IPv4 Addressing and Subnetting",
+        summary: "Covers binary conversions, network/broadcast/usable ranges, VLSM for five subnets, re-addressing the lab, and gateway pings.",
+        tags: ["IPv4", "Subnetting", "VLSM", "Binary"],
+        date: "2026-11-12", status: "completed", score: "10/10",
+        files: ["docs/ccna-w1t2-ipv4-addressing-subnetting.pdf"] },
+      { id: "ccna-w1t3", track: "CCNA Networking", week: 1, task: 3,
+        title: "The IOS Command Line, Interfaces and Recovery",
+        summary: "Covers IOS modes, hostname/banner/passwords, SSH, show commands, saving config, reload persistence, and password recovery.",
+        tags: ["Cisco IOS", "SSH", "show running-config", "Password Recovery"],
+        date: "2026-11-14", status: "completed", score: "10/10",
+        files: ["docs/ccna-w1t3-ios-command-line-interfaces-recovery.pdf"] },
+      { id: "ccna-w2t4", track: "CCNA Networking", week: 2, task: 4,
+        title: "VLANs and Access Ports",
+        summary: "Explains broadcast domains, creates VLANs 10/20/30, assigns access ports, proves VLAN isolation, and reads MAC address table.",
+        tags: ["VLAN", "Access Ports", "Broadcast Domain", "MAC Table"],
+        date: "2026-11-17", status: "completed", score: "10/10",
+        files: ["docs/ccna-w2t4-vlans-access-ports.pdf"] },
+      { id: "ccna-w2t5", track: "CCNA Networking", week: 2, task: 5,
+        title: "Trunking, 802.1Q and the Native VLAN",
+        summary: "Configures trunk links, allowed VLAN lists, 802.1Q frame fields, native VLAN mismatch diagnosis, and tagged frame capture.",
+        tags: ["Trunking", "802.1Q", "Native VLAN", "DTP"],
+        date: "2026-11-19", status: "completed", score: "10/10",
+        files: ["docs/ccna-w2t5-trunking-8021q-native-vlan.pdf"] },
+      { id: "ccna-w2t6", track: "CCNA Networking", week: 2, task: 6,
+        title: "Spanning Tree and EtherChannel",
+        summary: "Covers RSTP loop blocking, root bridge election, priority changes, PortFast/BPDU Guard, and LACP EtherChannel.",
+        tags: ["STP", "RSTP", "PortFast", "BPDU Guard", "LACP"],
+        date: "2026-11-21", status: "completed", score: "10/10",
+        files: ["docs/ccna-w2t6-spanning-tree-etherchannel.pdf"] },
+      { id: "ccna-w3t7", track: "CCNA Networking", week: 3, task: 7,
+        title: "Static and Default Routing",
+        summary: "Builds three networks with two routers, static/default routes, show ip route analysis, administrative distance, and floating static failover.",
+        tags: ["Static Routing", "Default Route", "Administrative Distance", "Failover"],
+        date: "2026-11-24", status: "completed", score: "10/10",
+        files: ["docs/ccna-w3t7-static-default-routing.pdf"] },
+      { id: "ccna-w3t8", track: "CCNA Networking", week: 3, task: 8,
+        title: "OSPFv2 Single-Area",
+        summary: "Configures single-area OSPF across three routers, router IDs, passive interfaces, hello/dead timer mismatch diagnosis, and cost path manipulation.",
+        tags: ["OSPFv2", "Router ID", "Passive Interface", "Traceroute"],
+        date: "2026-11-26", status: "completed", score: "10/10",
+        files: ["docs/ccna-w3t8-ospfv2-single-area.pdf"] },
+      { id: "ccna-w3t9", track: "CCNA Networking", week: 3, task: 9,
+        title: "Inter-VLAN Routing and First-Hop Redundancy",
+        summary: "Compares router-on-a-stick and Layer 3 SVI routing, configures HSRP virtual IP, failover packet loss, and preemption.",
+        tags: ["Router-on-a-Stick", "SVI", "HSRP", "Failover"],
+        date: "2026-11-28", status: "completed", score: "10/10",
+        files: ["docs/ccna-w3t9-inter-vlan-routing-first-hop-redundancy.pdf"] },
+      { id: "ccna-w4t10", track: "CCNA Networking", week: 4, task: 10,
+        title: "DHCP, NAT and PAT",
+        summary: "Configures DHCP pools/exclusions, ip helper-address relay, PAT for LAN internet access, and show ip nat translations.",
+        tags: ["DHCP", "ip helper-address", "NAT", "PAT"],
+        date: "2026-12-01", status: "completed", score: "10/10",
+        files: ["docs/ccna-w4t10-dhcp-nat-pat.pdf"] },
+      { id: "ccna-w4t11", track: "CCNA Networking", week: 4, task: 11,
+        title: "IPv6 Addressing & Dual-Stack Routing",
+        summary: "Covers IPv6 address types, EUI-64 by hand, ipv6 unicast-routing, SLAAC, and dual-stack IPv4/IPv6 pings.",
+        tags: ["IPv6", "EUI-64", "SLAAC", "Dual-Stack"],
+        date: "2026-12-03", status: "completed", score: "10/10",
+        files: ["docs/ccna-w4t11-ipv6-addressing-dual-stack-routing.pdf"] },
+      { id: "ccna-w4t12", track: "CCNA Networking", week: 4, task: 12,
+        title: "Access Control Lists",
+        summary: "Covers wildcard masks, standard and named extended ACLs, direction/placement, implicit deny, line testing, and hit counters.",
+        tags: ["ACL", "Wildcard Mask", "Extended ACL", "Hit Counters"],
+        date: "2026-12-05", status: "completed", score: "10/10",
+        files: ["docs/ccna-w4t12-access-control-lists.pdf"] },
+      { id: "ccna-w5t13", track: "CCNA Networking", week: 5, task: 13,
+        title: "Device Hardening and Layer 2 Security",
+        summary: "Covers SSH-only management, banners/timeouts, port security violation modes, DHCP snooping, and dynamic ARP inspection.",
+        tags: ["Hardening", "SSH", "Port Security", "DHCP Snooping", "DAI"],
+        date: "2026-12-08", status: "completed", score: "10/10",
+        files: ["docs/ccna-w5t13-device-hardening-layer2-security.pdf"] },
+      { id: "ccna-w5t14", track: "CCNA Networking", week: 5, task: 14,
+        title: "Wireless Networking",
+        summary: "Explains autonomous vs controller-based APs, WLC WLAN build, SSIDs mapped to VLANs, WPA2/WPA3, and client VLAN verification.",
+        tags: ["WLC", "SSID", "VLAN Mapping", "WPA2", "WPA3"],
+        date: "2026-12-10", status: "completed", score: "10/10",
+        files: ["docs/ccna-w5t14-wireless-networking.pdf"] },
+      { id: "ccna-w5t15", track: "CCNA Networking", week: 5, task: 15,
+        title: "Automation and Programmability",
+        summary: "Covers traditional/controller/intent-based networking, JSON, REST API request/response, Python config script, and Ansible use cases.",
+        tags: ["Automation", "REST API", "JSON", "Python", "Ansible"],
+        date: "2026-12-12", status: "completed", score: "10/10",
+        files: ["docs/ccna-w5t15-automation-programmability.pdf"] },
+      { id: "ccna-w6t16", track: "CCNA Networking", week: 6, task: 16,
+        title: "Timed Troubleshooting — Fix a Network You Did Not Build",
+        summary: "Upcoming Week 6 task: timed troubleshooting of a network not built by the intern.",
+        tags: ["Troubleshooting", "Timed Lab", "Upcoming"],
+        date: "2026-12-15", status: "upcoming", score: null, files: [] },
+      { id: "ccna-w6t17", track: "CCNA Networking", week: 6, task: 17,
+        title: "CCNA 200-301 Exam Preparation",
+        summary: "Upcoming Week 6 task: CCNA 200-301 exam preparation.",
+        tags: ["CCNA 200-301", "Exam Prep", "Upcoming"],
+        date: "2026-12-17", status: "upcoming", score: null, files: [] },
+      { id: "ccna-w6t18", track: "CCNA Networking", week: 6, task: 18,
+        title: "CAPSTONE — Design, Build and Document a Full Enterprise Network",
+        summary: "Upcoming Week 6 capstone: design, build, and document a full enterprise network.",
+        tags: ["Capstone", "Enterprise Network", "Documentation", "Upcoming"],
+        date: "2026-12-19", status: "upcoming", score: null, files: [] }
+    ];
+
+    const $ = (sel) => document.querySelector(sel);
+    const $$ = (sel) => Array.from(document.querySelectorAll(sel));
+
+    const esc = (value) =>
+      String(value).replace(/[&<>"']/g, (char) => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[char]));
+
+    const fileUrl = (file) => "./" + encodeURI(file);
+
+    const formatDate = (iso) => {
+      const date = new Date(iso + "T00:00:00");
+      return date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+    };
+
+    const completedProjects = PROJECTS.filter((p) => p.status === "completed");
+
+    let activeFilter = "all";
+    let searchQuery = "";
+    let pdfDoc = null;
+    let currentProject = null;
+    let currentCompletedIndex = -1;
+    let currentPage = 1;
+    let currentZoom = 1;
+    let currentPdfUrl = null;
+    let renderTask = null;
+
+    function setFilter(filter) {
+      activeFilter = filter;
+      $$(".filter-btn").forEach((button) => {
+        const isActive = button.dataset.filter === filter;
+        button.classList.toggle("active", isActive);
+        button.setAttribute("aria-selected", String(isActive));
+      });
+      renderProjects();
+    }
+
+    function matchesFilter(project) {
+      if (activeFilter === "soc") return project.track === "SOC Analyst";
+      if (activeFilter === "ccna") return project.track === "CCNA Networking";
+      if (activeFilter === "completed") return project.status === "completed";
+      if (activeFilter === "upcoming") return project.status === "upcoming";
+      return true;
+    }
+
+    function matchesSearch(project) {
+      if (!searchQuery) return true;
+      const haystack = [
+        project.title,
+        project.summary,
+        project.track,
+        `week ${project.week}`,
+        `task ${project.task}`,
+        project.status,
+        ...(project.tags || [])
+      ].join(" ").toLowerCase();
+      return haystack.includes(searchQuery);
+    }
+
+    function projectCard(project) {
+      const isCompleted = project.status === "completed";
+      const trackClass = project.track === "SOC Analyst"
+        ? "border-cyan-400/20 bg-cyan-400/10 text-cyan-300"
+        : "border-emerald-400/20 bg-emerald-400/10 text-emerald-300";
+
+      const statusClass = isCompleted
+        ? "border-mint/20 bg-mint/10 text-mint"
+        : "border-amber-300/20 bg-amber-300/10 text-amber-200";
+
+      const statusLabel = isCompleted ? "Submitted" : "Upcoming";
+
+      const titleHtml = isCompleted
+        ? `<button type="button" data-read="${project.id}" class="text-left font-semibold leading-snug text-white transition hover:text-mint">${esc(project.title)}</button>`
+        : `<span class="font-semibold leading-snug text-slate-300">${esc(project.title)}</span>`;
+
+      const actions = isCompleted
+        ? `
+          <button type="button" data-read="${project.id}"
+                  class="rounded-lg bg-mint px-3 py-2 text-xs font-semibold text-ink transition hover:bg-emerald-300">
+            Read here
+          </button>
+          <a href="${fileUrl(project.files[0])}" target="_blank" rel="noopener"
+             class="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300 transition hover:bg-white/10">
+            Open PDF ↗
+          </a>
+        `
+        : `
+          <span class="rounded-lg border border-amber-300/20 bg-amber-300/10 px-3 py-2 text-xs font-semibold text-amber-200">
+            Unlocks ${formatDate(project.date)}
+          </span>
+        `;
+
+      const tagsHtml = (project.tags || []).map((tag) => `
+        <span class="rounded-md border border-white/10 bg-white/[0.03] px-2 py-1 text-[10px] font-medium text-slate-400">
+          ${esc(tag)}
+        </span>
+      `).join("");
+
+      return `
+        <article id="${project.id}" class="project-card scroll-mt-28 rounded-2xl border border-white/10 bg-panel p-5 transition hover:border-mint/30 hover:bg-[#0d1f36]">
+          <div class="flex items-start justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-full border px-2.5 py-1 text-[11px] font-semibold ${trackClass}">
+                ${esc(project.track)}
+              </span>
+              <span class="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-semibold text-slate-400">
+                Week ${project.week} · Task ${project.task}
+              </span>
+            </div>
+            <span class="shrink-0 rounded-full border px-2.5 py-1 text-[11px] font-semibold ${statusClass}">
+              ${statusLabel}
+            </span>
+          </div>
+
+          <div class="mt-4 flex items-start gap-2">
+            <a href="#${project.id}" class="anchor-link mt-1 text-xs font-bold text-mint" aria-label="Permalink to ${esc(project.title)}">#</a>
+            <h3 class="text-base font-semibold leading-snug text-white">${titleHtml}</h3>
+          </div>
+
+          <p class="mt-3 text-sm leading-6 text-slate-400">${esc(project.summary)}</p>
+
+          <div class="mt-3 flex flex-wrap gap-1.5">${tagsHtml}</div>
+
+          <div class="mt-3 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+            <span>Issued ${formatDate(project.date)}</span>
+            ${isCompleted ? `<span class="text-slate-700">•</span><span class="text-mint">${esc(project.score)}</span>` : ""}
+          </div>
+
+          <div class="mt-5 flex flex-wrap items-center gap-2">${actions}</div>
+        </article>
+      `;
+    }
+
+    function renderProjects() {
+      const grid = $("#projectGrid");
+      const filtered = PROJECTS
+        .filter((p) => matchesFilter(p) && matchesSearch(p))
+        .sort((a, b) => a.week - b.week || a.task - b.task || (a.track === "SOC Analyst" ? -1 : 1));
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-2xl border border-white/10 bg-panel p-8 text-center text-sm text-slate-400">
+            No projects match your search. Try clearing the filter or searching for “OSPF”, “SIEM”, “VLAN”, etc.
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(projectCard).join("");
+    }
+
+    function updateCounts() {
+      $("#count-all").textContent = PROJECTS.length;
+      $("#count-soc").textContent = PROJECTS.filter((p) => p.track === "SOC Analyst").length;
+      $("#count-ccna").textContent = PROJECTS.filter((p) => p.track === "CCNA Networking").length;
+      $("#count-completed").textContent = PROJECTS.filter((p) => p.status === "completed").length;
+      $("#count-upcoming").textContent = PROJECTS.filter((p) => p.status === "upcoming").length;
+    }
+
+    const modal = $("#pdfModal");
+    const pdfCanvas = $("#pdfCanvas");
+    const pdfCanvasWrap = $("#pdfCanvasWrap");
+    const pdfStatus = $("#pdfStatus");
+    const pdfPageInput = $("#pdfPageInput");
+    const pdfPageCount = $("#pdfPageCount");
+    const pdfZoomLabel = $("#pdfZoomLabel");
+    const pdfPrevPageBtn = $("#pdfPrevPage");
+    const pdfNextPageBtn = $("#pdfNextPage");
+    const pdfPrevProjectBtn = $("#pdfPrevProject");
+    const pdfNextProjectBtn = $("#pdfNextProject");
+    const pdfOpenNew = $("#pdfOpenNew");
+    const pdfDownload = $("#pdfDownload");
+
+    async function ensurePdfReady() {
+      await window.__pdfJsReady;
+      if (!window.pdfjsLib) {
+        throw new Error("PDF.js failed to load from local vendor or CDN.");
+      }
+    }
+
+    async function loadPdfDocument(project) {
+      await ensurePdfReady();
+
+      if (!project.files || project.files.length === 0) {
+        throw new Error("No PDF file is listed for this project.");
+      }
+
+      let lastError = null;
+      for (const file of project.files) {
+        const url = fileUrl(file);
+        try {
+          const loadingTask = window.pdfjsLib.getDocument(url);
+          const doc = await loadingTask.promise;
+          return { doc, url };
+        } catch (error) {
+          lastError = error;
+        }
+      }
+      throw lastError || new Error("Unable to load the PDF.");
+    }
+
+    function setPdfFallback(url) {
+      pdfStatus.classList.remove("hidden");
+      pdfStatus.innerHTML = `
+        <div class="space-y-2">
+          <div class="font-semibold text-white">The in-page reader could not load this PDF.</div>
+          <div class="text-slate-400">You can still open or download it directly:</div>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="${url}" target="_blank" rel="noopener"
+               class="rounded-lg bg-mint px-3 py-2 text-xs font-semibold text-ink">
+              Open PDF in new tab ↗
+            </a>
+            <a href="${url}" download
+               class="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs font-semibold text-slate-300">
+              Download PDF
+            </a>
+          </div>
+        </div>
+      `;
+    }
+
+    async function renderPdfPage() {
+      if (!pdfDoc) return;
+
+      try {
+        if (renderTask) {
+          renderTask.cancel();
+          renderTask = null;
+        }
+
+        pdfCanvasWrap.classList.remove("hidden");
+        pdfStatus.classList.add("hidden");
+
+        const page = await pdfDoc.getPage(currentPage);
+        const baseViewport = page.getViewport({ scale: 1 });
+
+        const availableWidth = Math.max(320, pdfCanvasWrap.clientWidth - 24);
+        const fitScale = Math.min(1.6, availableWidth / baseViewport.width);
+        const viewport = page.getViewport({ scale: fitScale * currentZoom });
+
+        const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+        pdfCanvas.width = Math.floor(viewport.width * pixelRatio);
+        pdfCanvas.height = Math.floor(viewport.height * pixelRatio);
+        pdfCanvas.style.width = Math.floor(viewport.width) + "px";
+        pdfCanvas.style.height = Math.floor(viewport.height) + "px";
+
+        const context = pdfCanvas.getContext("2d");
+        context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+
+        renderTask = page.render({ canvasContext: context, viewport });
+        await renderTask.promise;
+        renderTask = null;
+
+        pdfPageInput.value = currentPage;
+        pdfPageCount.textContent = pdfDoc.numPages;
+        pdfZoomLabel.textContent = Math.round(currentZoom * 100) + "%";
+
+        pdfPrevPageBtn.disabled = currentPage <= 1;
+        pdfNextPageBtn.disabled = currentPage >= pdfDoc.numPages;
+        updateProjectNav();
+      } catch (error) {
+        if (error && error.name === "RenderingCancelledException") return;
+        console.error(error);
+        pdfStatus.classList.remove("hidden");
+        pdfStatus.innerHTML = `
+          <div class="font-semibold text-white">Unable to render this page.</div>
+          <div class="mt-1 text-slate-400">Try opening the PDF directly.</div>
+        `;
+      }
+    }
+
+    function updateProjectNav() {
+      if (!currentProject) return;
+      currentCompletedIndex = completedProjects.findIndex((p) => p.id === currentProject.id);
+      pdfPrevProjectBtn.disabled = currentCompletedIndex <= 0;
+      pdfNextProjectBtn.disabled = currentCompletedIndex >= completedProjects.length - 1;
+    }
+
+    async function openReader(projectId) {
+      const project = PROJECTS.find((item) => item.id === projectId);
+      if (!project || project.status !== "completed") return;
+
+      currentProject = project;
+      currentPage = 1;
+      currentZoom = 1;
+      currentPdfUrl = fileUrl(project.files[0]);
+
+      $("#pdfModalMeta").textContent = `${project.track} · Week ${project.week} · Task ${project.task}`;
+      $("#pdfModalTitle").textContent = project.title;
+
+      pdfOpenNew.href = currentPdfUrl;
+      pdfDownload.href = currentPdfUrl;
+      pdfPageCount.textContent = "–";
+      pdfPageInput.value = 1;
+      pdfPageInput.max = 1;
+      pdfZoomLabel.textContent = "100%";
+      pdfPrevPageBtn.disabled = true;
+      pdfNextPageBtn.disabled = true;
+
+      pdfCanvasWrap.classList.add("hidden");
+      pdfStatus.classList.remove("hidden");
+      pdfStatus.textContent = "Loading PDF…";
+
+      modal.classList.remove("hidden");
+      document.body.classList.add("overflow-hidden");
+
+      requestAnimationFrame(() => $("#pdfCloseBtn").focus());
+
+      try {
+        await ensurePdfReady();
+        const { doc, url } = await loadPdfDocument(project);
+        pdfDoc = doc;
+        currentPdfUrl = url;
+        pdfOpenNew.href = url;
+        pdfDownload.href = url;
+        pdfPageInput.max = doc.numPages;
+        pdfPageCount.textContent = doc.numPages;
+        await renderPdfPage();
+      } catch (error) {
+        console.error(error);
+        setPdfFallback(currentPdfUrl);
+      }
+    }
+
+    function closeReader() {
+      modal.classList.add("hidden");
+      document.body.classList.remove("overflow-hidden");
+
+      if (renderTask) {
+        try { renderTask.cancel(); } catch (_) {}
+        renderTask = null;
+      }
+
+      if (pdfDoc) {
+        try { pdfDoc.destroy(); } catch (_) {}
+        pdfDoc = null;
+      }
+
+      currentProject = null;
+      currentPdfUrl = null;
+      currentPage = 1;
+      currentZoom = 1;
+    }
+
+    function navigateProject(delta) {
+      if (!currentProject) return;
+      const next = completedProjects[currentCompletedIndex + delta];
+      if (!next) return;
+      closeReader();
+      openReader(next.id);
+    }
+
+    $$(".filter-btn").forEach((button) => {
+      button.addEventListener("click", () => setFilter(button.dataset.filter));
+    });
+
+    $("#searchInput").addEventListener("input", (event) => {
+      searchQuery = event.target.value.trim().toLowerCase();
+      renderProjects();
+    });
+
+    $("#projectGrid").addEventListener("click", (event) => {
+      const trigger = event.target.closest("[data-read]");
+      if (!trigger) return;
+      openReader(trigger.dataset.read);
+    });
+
+    modal.addEventListener("click", (event) => {
+      if (event.target.closest("[data-close-modal]") || event.target.closest("#pdfCloseBtn")) {
+        closeReader();
+      }
+    });
+
+    pdfPrevPageBtn.addEventListener("click", () => {
+      if (currentPage > 1) { currentPage -= 1; renderPdfPage(); }
+    });
+
+    pdfNextPageBtn.addEventListener("click", () => {
+      if (pdfDoc && currentPage < pdfDoc.numPages) { currentPage += 1; renderPdfPage(); }
+    });
+
+    pdfPageInput.addEventListener("change", () => {
+      if (!pdfDoc) return;
+      const nextPage = Number(pdfPageInput.value);
+      if (Number.isFinite(nextPage) && nextPage >= 1 && nextPage <= pdfDoc.numPages) {
+        currentPage = nextPage;
+        renderPdfPage();
+      } else {
+        pdfPageInput.value = currentPage;
+      }
+    });
+
+    $("#pdfZoomOut").addEventListener("click", () => {
+      currentZoom = Math.max(0.5, currentZoom - 0.25);
+      renderPdfPage();
+    });
+
+    $("#pdfZoomIn").addEventListener("click", () => {
+      currentZoom = Math.min(3, currentZoom + 0.25);
+      renderPdfPage();
+    });
+
+    pdfPrevProjectBtn.addEventListener("click", () => navigateProject(-1));
+    pdfNextProjectBtn.addEventListener("click", () => navigateProject(1));
+
+    document.addEventListener("keydown", (event) => {
+      if (modal.classList.contains("hidden")) return;
+      if (event.key === "Escape") closeReader();
+      if (event.key === "ArrowLeft" && currentPage > 1) { currentPage -= 1; renderPdfPage(); }
+      if (event.key === "ArrowRight" && pdfDoc && currentPage < pdfDoc.numPages) { currentPage += 1; renderPdfPage(); }
+    });
+
+    let resizeTimer = null;
+    window.addEventListener("resize", () => {
+      if (!pdfDoc) return;
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => renderPdfPage(), 200);
+    });
+
+    updateCounts();
+    renderProjects();
+  </script>
+</body>
+</html>
