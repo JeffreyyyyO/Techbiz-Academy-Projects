@@ -1,0 +1,32 @@
+::selection { background: rgba(33, 243, 166, .25); }
+
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(30, 51, 80, .35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 51, 80, .35) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.filter-btn.active {
+  background: rgba(33, 243, 166, .12);
+  border-color: rgba(33, 243, 166, .45);
+  color: #21f3a6;
+}
+
+.pdf-canvas {
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+}
+
+.anchor-link {
+  opacity: 0;
+  transition: opacity .15s ease;
+}
+
+.project-card:hover .anchor-link,
+.project-card:focus-within .anchor-link {
+  opacity: 1;
+}
