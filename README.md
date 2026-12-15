@@ -47,7 +47,7 @@ This section contains the completed Cybersecurity & Networking projects from bot
 
 This section covers other challenges and achievements from the programs — including TryHackMe practicals, Cisco Packet Tracer labs, capstones, and additional notes.
 
-👉 **[View the Achievements page →](https://jeffreyyyyo.github.io/Techbiz-Academy-Projects/achievements.html)**
+**[View the Achievements page →](https://jeffreyyyyo.github.io/Techbiz-Academy-Projects/achievements.html)**
 
 ---
 
